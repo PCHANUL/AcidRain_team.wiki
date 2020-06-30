@@ -1,25 +1,28 @@
 # 산성비
-> 타자연습게임 + 코드
+> 코딩을 시작하는 우리에게는 타이핑마저 어렵다!
+
+**타이핑게임 + 코드**
+* 타이핑 연습과 더불어 익숙해지는 코드
+* 다른 사람이 즐길 수 있는 나만의 스테이지
+* 나의 실력이 보이는 랭킹 시스템
+
+ 
 
 ![](https://lh3.googleusercontent.com/pw/ACtC-3eER6Ft-XAlKFFkYCbUQ7UiDMzzZkJFRF2ZHwqIUTrR5HCzVwqdRzdj1yfb85DGKsz-u57RjZQggRr44LLaf7g-OlgB2XZ8i5nKRnUPd3bnpy_4zesJPOEX0V_69te_NVayzlp3ZZwLa05PzDbUQrxp=w416-h296-no?authuser=0)
 
+---
 
-* 가볍게 즐기는 코드 타자연습
-* 랭킹 시스템
-* 내가 만드는 스테이지
-
-
-> 서비스와 페이지 기획
+## **서비스와 페이지 기획**
 
 ![](https://lh3.googleusercontent.com/pw/ACtC-3eCpJA6TGeaPb26CWyqaZUKhOz-uV20C9aXBrt8qSBnIpPU9YpnEnkAQHK6l9giYyFFGAPDC4IAqdk0bJ9tQadCDx0QM4q0hH4MbRhIaBW_eX5LsfjL1vi0U_KQyUKB6vriQu-cBZ39Hq33uAMgh3Gx=w896-h673-no?authuser=0)
 ![](https://lh3.googleusercontent.com/pw/ACtC-3cOCiFbov75qDJ9KEU2j6p5c3BqGDoedBHTVKKNbuoa5EL9jm86Zc31wZFtLcMEN114XK57maHZh3k4EwprnQxCYqEFnUkS71CL2_p9QgaZWQl4_aumBnipvGrW6WYtPGVfFBuMuSaaGTpfjLhfCn9Y=w896-h485-no?authuser=0)
 ![](https://lh3.googleusercontent.com/pw/ACtC-3eEINZTxSQuswxwPF7ipGHZsceefkHxywjUtTB6T5uWm6itSlM3zyCPNdi0uZfYU4Fn6OP2ozUH-hZb3oKsjT73O92FBtVOMx-j4MbMe-cpueBo33IZ0rXkpDRvJ2RJaqzAwiOn2grPyzbx35BICWWz=w896-h524-no?authuser=0)
 
-> 기능플로우
+## **기능플로우**
 
 ![](https://lh3.googleusercontent.com/pw/ACtC-3fIZx8wfjxD7mh-3bXEIG6htjd3b_XAybREBFrOm0C70pARKRX8U2Qhw8RQX1aFIzMCGTo06bKvS-w4Wx2GOdVkKgD2nNo0TlZWlt_4NYFi-QCNzWuSlL2xcY8mBb3Yh5zibsIbGJ2u0YDwKVv7hG25=w673-h535-no?authuser=0)
 
-> 스키마
+## **스키마**
 
 ![](https://lh3.googleusercontent.com/pw/ACtC-3dX2De_3yqTi64KWlqRd6D1VbLS9XpaxLN-F_hqqAVgw3t0xCMMBGhJwAu1gEKG8BIo6RRmPPzwrv46mPgzkl6bP1Tdfek7Zrz6-6zwnS8LJ3E6nnSga_eE267YC9cPcxGzfdcmQnNbnU1xlChd9CeT=w590-h385-no?authuser=0)
 
