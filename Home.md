@@ -1,13 +1,18 @@
 # 1. About
 > 타자연습게임 + 코드
 
+![](https://photos.google.com/share/AF1QipPwnQzuKYQJwpFKRagdpSxh_aHDavX1jTSH-PFTo_iJ5T2uLoiHXK2Zan-qQU5k2g/photo/AF1QipNnmMCGCmfH3pt1OPf7XNSfYXDT3eii8K11Y5-5?key=S2twNnBjR25KRmc5UFhuRGNHeW1qWjBrZ09hWFlB)
+
 * 가볍게 즐기는 코드 타자연습
 * 내가 만드는 스테이지
 * 랭킹 시스템
 
-[크게보기](https://photos.google.com/share/AF1QipPwnQzuKYQJwpFKRagdpSxh_aHDavX1jTSH-PFTo_iJ5T2uLoiHXK2Zan-qQU5k2g/photo/AF1QipP1rd34ztdMAR6nVcrn4JEZBFwvlQRHMBoDWLre?key=S2twNnBjR25KRmc5UFhuRGNHeW1qWjBrZ09hWFlB)
+![](https://lh3.googleusercontent.com/pw/ACtC-3eCpJA6TGeaPb26CWyqaZUKhOz-uV20C9aXBrt8qSBnIpPU9YpnEnkAQHK6l9giYyFFGAPDC4IAqdk0bJ9tQadCDx0QM4q0hH4MbRhIaBW_eX5LsfjL1vi0U_KQyUKB6vriQu-cBZ39Hq33uAMgh3Gx=w896-h673-no?authuser=0)
+![](https://lh3.googleusercontent.com/pw/ACtC-3cOCiFbov75qDJ9KEU2j6p5c3BqGDoedBHTVKKNbuoa5EL9jm86Zc31wZFtLcMEN114XK57maHZh3k4EwprnQxCYqEFnUkS71CL2_p9QgaZWQl4_aumBnipvGrW6WYtPGVfFBuMuSaaGTpfjLhfCn9Y=w896-h485-no?authuser=0)
+![](https://lh3.googleusercontent.com/pw/ACtC-3eEINZTxSQuswxwPF7ipGHZsceefkHxywjUtTB6T5uWm6itSlM3zyCPNdi0uZfYU4Fn6OP2ozUH-hZb3oKsjT73O92FBtVOMx-j4MbMe-cpueBo33IZ0rXkpDRvJ2RJaqzAwiOn2grPyzbx35BICWWz=w896-h524-no?authuser=0)
 
-![plan](https://lh3.googleusercontent.com/pw/ACtC-3eDhbt4I6kFZjMyBydNXn-uzSWB6XWuyPHXpA41486d4yzBr3QApDyXH3tgm_Xxe7z5GQPpeLWBPbkQsaGkRfj5B_EFXmIMbgeODyA00rEGcKbh7pizHrEYOsblM_nb5ffld3bnYpxSDA0J7Ux9G6xg=w672-h1216-no?authuser=0)
+
+![기능플로우](https://lh3.googleusercontent.com/pw/ACtC-3cJXRM92BmpxCBN8IYaomTLH9oBUSWMtAaAOvAj3hxX7aIO2oZn_czwZ5Dy8AuYYNVFRUGe6Te-jatv6_5aZAFU_cfde0ZKrctmHIEWjurLYApkDqnqE8gRv9oktPfnOUeHoGbx4B0Hb7FSq2VwbKgY=w503-h449-no?authuser=0)
 
 # 2. Stand up Meeting time
 10:00 - 10:30
