@@ -5,6 +5,8 @@
 * 자신만의 스테이지를 작성
 * 치열한 랭킹 시스템
 
+![](https://lh3.googleusercontent.com/pw/ACtC-3cN7Mf_jwxeY6_if1FmppuEkSXmgKUH0sio_a4I83644zZ-I8_D4gFKEOQ4Pm4psqd77Sr066VHkC6EE35cLlLRL6spxq6wmo6a4NPRSEFjnpton0OUkjovjtC0mxUT1lnDK_2Z-uMI4tDN2EPhth9O=w675-h1216-no?authuser=0)
+
 # 2. Stand up Meeting time
 10:00 - 10:30
 
