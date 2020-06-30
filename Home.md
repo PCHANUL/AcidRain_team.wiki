@@ -1,7 +1,8 @@
-# 1. About
+# 산성비
 > 타자연습게임 + 코드
 
-![](https://photos.google.com/share/AF1QipPwnQzuKYQJwpFKRagdpSxh_aHDavX1jTSH-PFTo_iJ5T2uLoiHXK2Zan-qQU5k2g/photo/AF1QipNnmMCGCmfH3pt1OPf7XNSfYXDT3eii8K11Y5-5?key=S2twNnBjR25KRmc5UFhuRGNHeW1qWjBrZ09hWFlB)
+![](https://lh3.googleusercontent.com/pw/ACtC-3eER6Ft-XAlKFFkYCbUQ7UiDMzzZkJFRF2ZHwqIUTrR5HCzVwqdRzdj1yfb85DGKsz-u57RjZQggRr44LLaf7g-OlgB2XZ8i5nKRnUPd3bnpy_4zesJPOEX0V_69te_NVayzlp3ZZwLa05PzDbUQrxp=w416-h296-no?authuser=0)
+
 
 * 가볍게 즐기는 코드 타자연습
 * 내가 만드는 스테이지
