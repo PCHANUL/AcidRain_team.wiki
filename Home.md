@@ -3,7 +3,7 @@
 
 **타이핑게임 + 코드**
 * 타이핑 연습과 더불어 익숙해지는 코드
-* 다른 사람이 즐길 수 있는 나만의 스테이지
+* 다른 사람과 함께 즐기는 나만의 스테이지
 * 나의 실력이 보이는 랭킹 시스템
 
  
@@ -26,7 +26,7 @@
 
 ![](https://lh3.googleusercontent.com/pw/ACtC-3dX2De_3yqTi64KWlqRd6D1VbLS9XpaxLN-F_hqqAVgw3t0xCMMBGhJwAu1gEKG8BIo6RRmPPzwrv46mPgzkl6bP1Tdfek7Zrz6-6zwnS8LJ3E6nnSga_eE267YC9cPcxGzfdcmQnNbnU1xlChd9CeT=w590-h385-no?authuser=0)
 
-# 2. Stand up Meeting time
+# Stand up Meeting time
 10:00 - 10:30
 
 # 3. Team Rule
