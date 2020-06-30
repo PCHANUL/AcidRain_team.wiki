@@ -5,7 +5,7 @@
 * 자신만의 스테이지를 작성
 * 치열한 랭킹 시스템
 
-[![plan](https://lh3.googleusercontent.com/pw/ACtC-3eDhbt4I6kFZjMyBydNXn-uzSWB6XWuyPHXpA41486d4yzBr3QApDyXH3tgm_Xxe7z5GQPpeLWBPbkQsaGkRfj5B_EFXmIMbgeODyA00rEGcKbh7pizHrEYOsblM_nb5ffld3bnYpxSDA0J7Ux9G6xg=w672-h1216-no?authuser=0)](https://photos.google.com/share/AF1QipPwnQzuKYQJwpFKRagdpSxh_aHDavX1jTSH-PFTo_iJ5T2uLoiHXK2Zan-qQU5k2g/photo/AF1QipP1rd34ztdMAR6nVcrn4JEZBFwvlQRHMBoDWLre?key=S2twNnBjR25KRmc5UFhuRGNHeW1qWjBrZ09hWFlB)
+[![plan](https://lh3.googleusercontent.com/pw/ACtC-3eDhbt4I6kFZjMyBydNXn-uzSWB6XWuyPHXpA41486d4yzBr3QApDyXH3tgm_Xxe7z5GQPpeLWBPbkQsaGkRfj5B_EFXmIMbgeODyA00rEGcKbh7pizHrEYOsblM_nb5ffld3bnYpxSDA0J7Ux9G6xg=w672-h1216-no?authuser=0)](https://photos.google.com/share/AF1QipPwnQzuKYQJwpFKRagdpSxh_aHDavX1jTSH-PFTo_iJ5T2uLoiHXK2Zan-qQU5k2g/photo/AF1QipP1rd34ztdMAR6nVcrn4JEZBFwvlQRHMBoDWLre?key=S2twNnBjR25KRmc5UFhuRGNHeW1qWjBrZ09hWFlB){: target="_blank"}
 
 # 2. Stand up Meeting time
 10:00 - 10:30
