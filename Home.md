@@ -40,8 +40,8 @@
 # Stack
 |Name|Stack||
 |------|---|---|
-|Front End|||
-|Back End|||
+|Front End|React||
+|Back End|Express, Mysql, Node.js||
 |Etc|||
 
 
