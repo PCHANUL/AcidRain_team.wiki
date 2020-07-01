@@ -44,7 +44,7 @@
 |Back End|Express, Mysql, Node.js||
 |Etc|||
 
-![](https://lh3.googleusercontent.com/pw/ACtC-3ecwStWp82pVDfBXRz4-nt7Qf_6hlMnGVVVT7nvA1YIsqY1dr3YSjDSUxrHlNfQkbNEJoxcBaD8w6srddQgT7WDoZ9EWz09JTGUm3GZALqvAiiVwMj1dftihzBLeJ2PViQcwpVUMoTYv3DytnadZfYq=w863-h508-no?authuser=0)
+![](https://lh3.googleusercontent.com/pw/ACtC-3eSdEqrUiG0NUOelOnD5vPsJkr39danE_knvXPEQuwRHlheGvdwCzABzVVuzJYzMj5JzyDeQrxT8fzpicLOFybez6tFG1QUvVCoSLmleu46Y7hr68-nZaZxjBYwg-SR-RJ7e1YqpIodsc2LJgE6OVzG=w727-h423-no?authuser=0)
 
 
 # Project Step
