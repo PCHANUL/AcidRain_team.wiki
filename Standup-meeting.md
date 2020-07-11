@@ -6,29 +6,42 @@
 * participants : `김나연, 이건민, 권오연, 박찬울`
 * sprint : `sprint1`
 * significant
-  * 화면구성
-  * DB  
-  * 팀룰설정
-  * 스키마작성
+  * 화면 구성
+  * 스키마 작성
+  * 팀룰 설정
 * etc
   * ...
   
 </details>
 <details>
-<summary>20.06.30</summary>
+<summary>Week1 Stand up Meeting 2020.06.30</summary>
 
-* miro를 사용하여 전체화면정리
-* 팀원의 역할정리
-* 태스크카드작성
+* date : 2020.06.30
+* participants : `김나연, 이건민, 권오연, 박찬울`
+* sprint : `sprint1`
+* significant
+  * 테스크 카드 작성
+  * 팀원의 역할분담
+  * 서비스 기획서 작성
+* etc
+  * 협업툴 변경(ziteboard -> miro)
 
 </details>
 
 <details>
-<summary>20.07.01</summary>
+<summary>Week1 Stand up Meeting 2020.07.01</summary>
 
-* sprint review 준비
-* client와 server 틀잡기
-* 컨셉증명(게임기본로직구현)
+* date : 2020.07.01
+* participants : `김나연, 이건민, 권오연, 박찬울`
+* sprint : `sprint1`
+* significant
+  * sprint review 준비
+  * client와 server 틀잡기
+  * 컨셉증명(게임 구현)
+* etc
+  * ...
+
+
 
 </details>
 <details>
