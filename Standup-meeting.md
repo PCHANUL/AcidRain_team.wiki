@@ -71,8 +71,8 @@
 * significant
   * client와 server연결
   * client
-    * 게임구현(점수계산, life표시, 게임종료)
-    * 랭킹페이지, 스타일
+    * 게임구현(점수계산, life표시, 게임종료, 입력피드백)
+    * 랭킹페이지, 게임결과, 스타일
   * server
     * sequelize로 controller 구성
 * etc
@@ -88,8 +88,8 @@
 * sprint : `sprint3 준비`
 * significant
   * client
-    * 게임구현
-    * 선택페이지
+    * 게임 CSS 정리
+    * nav구성, 스테이지만들기
   * server
     * controllers 테스트 후 수정
     * DB table 연관성
