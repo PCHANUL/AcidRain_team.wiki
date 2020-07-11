@@ -1,11 +1,17 @@
 ## Stand up meeting
 <details>
-<summary>20.06.29</summary>
+<summary>Week1 Stand up Meeting 2020.06.29</summary>
 
-* 화면구성
-* DB  
-* 팀룰설정
-* 스키마작성
+* date : 2020.06.29
+* participants : `김나연, 이건민, 권오연, 박찬울`
+* sprint : `sprint1`
+* significant
+  * 화면구성
+  * DB  
+  * 팀룰설정
+  * 스키마작성
+* etc
+  * ...
   
 </details>
 <details>
