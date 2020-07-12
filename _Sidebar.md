@@ -3,6 +3,7 @@
 - [기능플로우](https://github.com/codestates/AcidRain/wiki#기능플로우)
 - [스키마](https://github.com/codestates/AcidRain/wiki#스키마)
 - [스탠드업미팅](https://github.com/codestates/AcidRain/wiki#stand-up-meeting-time)
+  - [기록](https://github.com/codestates/AcidRain/wiki/Standup-meeting)
 - [팀룰](https://github.com/codestates/AcidRain/wiki#team-rule)
 - [기술스택](https://github.com/codestates/AcidRain/wiki#stack)
 - [프로젝트 스탭](https://github.com/codestates/AcidRain/wiki#project-step)
