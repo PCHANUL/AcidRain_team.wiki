@@ -27,7 +27,9 @@
 ![](https://lh3.googleusercontent.com/pw/ACtC-3dX2De_3yqTi64KWlqRd6D1VbLS9XpaxLN-F_hqqAVgw3t0xCMMBGhJwAu1gEKG8BIo6RRmPPzwrv46mPgzkl6bP1Tdfek7Zrz6-6zwnS8LJ3E6nnSga_eE267YC9cPcxGzfdcmQnNbnU1xlChd9CeT=w590-h385-no?authuser=0)
 
 # Stand up Meeting time
-10:00 - 10:30
+- 10:00 - 10:30
+
+[스탠드업 미팅기록](https://github.com/codestates/AcidRain/wiki/Standup-meeting)
 
 # Team Rule
 * 스페이스 / 탭 - ?
