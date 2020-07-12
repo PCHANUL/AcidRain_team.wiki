@@ -1,22 +1,8 @@
 - [[Home]]
 - [서비스와 페이지 기획](https://github.com/codestates/AcidRain/wiki#서비스와-페이지-기획)  
-  - 데이터베이스 스키마  
-  - 와이어프레임
-  - 아키텍쳐
-- 탐원 소개
-  - 팀원1
-  - 팀원2
-  - 팀원3
-  - 팀원4
-- 스프린트 기록
-  - 스탠드업
-    - 1주차 스탠드업
-    - 2주차 스탠드업
-  - 스프린트 회고
-    - 스프린트 1 회고
-    - 스프린트 2 회고
-    - 스프린트 3 회고
-- 룰
-  - 커밋 룰
-  - 팀 룰
-- 참고 레퍼런스
+- [기능플로우](https://github.com/codestates/AcidRain/wiki#기능플로우)
+- [스키마](https://github.com/codestates/AcidRain/wiki#스키마)
+- [스탠드업미팅](https://github.com/codestates/AcidRain/wiki#stand-up-meeting-time)
+- [팀룰](https://github.com/codestates/AcidRain/wiki#team-rule)
+- [기술스택](https://github.com/codestates/AcidRain/wiki#stack)
+- [프로젝트 스탭](https://github.com/codestates/AcidRain/wiki#project-step)
