@@ -1,5 +1,5 @@
 - [[Home]]
-- 프로젝트 기획  
+- [서비스와 페이지 기획](https://github.com/codestates/AcidRain/wiki#서비스와-페이지-기획)  
   - 데이터베이스 스키마  
   - 와이어프레임
   - 아키텍쳐
